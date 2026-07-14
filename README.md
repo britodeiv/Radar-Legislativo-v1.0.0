@@ -66,6 +66,9 @@ GERAR_EXE.bat
 
 O executável será criado na pasta `dist`.
 
+<img width="1056" height="880" alt="image" src="https://github.com/user-attachments/assets/34a4e2ef-b903-4394-b7ce-3b254a0f35b1" />
+
+
 ## Modos
 
 **Modo rápido:** faz a extração local, sem consultar a API.
